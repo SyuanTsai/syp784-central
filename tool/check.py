@@ -1,4 +1,4 @@
-# tool-interface: 1
+# tool-interface: 2
 import json
 
-print(json.dumps({"interface": 1, "version": "v2"}))
+print(json.dumps({"interface": 2, "version": "v2"}))
