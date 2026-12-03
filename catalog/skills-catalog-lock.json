@@ -1,0 +1,14 @@
+{
+  "catalogSchemaVersion": 3,
+  "catalogSha256": "b2b81eac9f994e52b638f1c08c116a571687c6a88a7e0ceb4594dcd9d6a3fd5a",
+  "consumerCi": {
+    "activationEpoch": null,
+    "repositories": {
+      "1481505841": {
+        "centralCommit": "d80c77335bd73514320a17761fb1ac187806a23d",
+        "status": "eligible"
+      }
+    }
+  },
+  "schemaVersion": 4
+}
