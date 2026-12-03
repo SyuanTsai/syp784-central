@@ -1,7 +1,6 @@
 {
-  "schemaVersion": 4,
   "catalogSchemaVersion": 3,
-  "catalogSha256": "322226e22392a05636f3811d104fda488d85caccab4b9fecb46224787e456d48",
+  "catalogSha256": "0000000000000000000000000000000000000000000000000000000000000000",
   "consumerCi": {
     "activationEpoch": null,
     "repositories": {
