@@ -5,7 +5,7 @@
     "activationEpoch": null,
     "repositories": {
       "1481505841": {
-        "centralCommit": "abc",
+        "centralCommit": "0000000000000000000000000000000000000001",
         "status": "eligible"
       }
     }
