@@ -5,8 +5,8 @@
     "activationEpoch": null,
     "repositories": {
       "1481505841": {
-        "centralCommit": "d80c77335bd73514320a17761fb1ac187806a23d",
-        "status": "quarantined"
+        "centralCommit": "e128a8f5548d38f97ad93a2bcdf318f088f79c2b",
+        "status": "eligible"
       }
     }
   },
