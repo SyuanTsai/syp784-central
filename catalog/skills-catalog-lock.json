@@ -3,7 +3,12 @@
   "catalogSha256": "322226e22392a05636f3811d104fda488d85caccab4b9fecb46224787e456d48",
   "consumerCi": {
     "activationEpoch": null,
-    "repositories": {}
+    "repositories": {
+      "1481505841": {
+        "centralCommit": "abc",
+        "status": "eligible"
+      }
+    }
   },
   "schemaVersion": 4
 }
